@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebQuest: Desvendando os Limites</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <div class="header-content">
+                <div class="header-title">
+                    <div class="logo">∞</div>
+                    <h1>WebQuest: Desvendando os Limites</h1>
+                </div>
+                <p class="header-subtitle">Uma jornada educacional pelo conceito fundamental do cálculo</p>
+            </div>
+        </header>
+
+        <div class="main-wrapper">
+            <aside class="sidebar">
+                <nav class="nav-menu">
+                    <button class="nav-btn active" data-section="introducao">
+                        <span class="icon">📖</span>
+                        <span>Introdução</span>
+                    </button>
+                    <button class="nav-btn" data-section="tarefa">
+                        <span class="icon">🎯</span>
+                        <span>Tarefa</span>
+                    </button>
+                    <button class="nav-btn" data-section="processo">
+                        <span class="icon">🧭</span>
+                        <span>Processo</span>
+                    </button>
+                    <button class="nav-btn" data-section="tutorial">
+                        <span class="icon">📚</span>
+                        <span>Tutorial</span>
+                    </button>
+                    <button class="nav-btn" data-section="exercicios">
+                        <span class="icon">⚡</span>
+                        <span>Exercícios</span>
+                    </button>
+                    <button class="nav-btn" data-section="recursos">
+                        <span class="icon">🔗</span>
+                        <span>Recursos</span>
+                    </button>
+                    <button class="nav-btn" data-section="orientacao">
+                        <span class="icon">💡</span>
+                        <span>Orientação</span>
+                    </button>
+                    <button class="nav-btn" data-section="conclusao">
+                        <span class="icon">✓</span>
+                        <span>Conclusão</span>
+                    </button>
+                    <button class="nav-btn" data-section="autores">
+                        <span class="icon">👥</span>
+                        <span>Autores</span>
+                    </button>
+                </nav>
+            </aside>
+
+            <main class="content">
+                <section id="introducao" class="section active">
+                    <h2>O que é Limite de uma Função?</h2>
+                    <div class="section-content">
+                        <p>O conceito de <strong>limite</strong> é um dos pilares fundamentais do cálculo. Ele descreve o comportamento de uma função quando a variável independente se aproxima de um determinado valor.</p>
+                        <p>Formalmente, dizemos que o limite de f(x) quando x tende a 'a' é L, se para todo ε > 0, existe um δ > 0 tal que: 0 < |x - a| < δ ⟹ |f(x) - L| < ε</p>
+                        <div class="highlight-box">
+                            <p><strong>Notação Matemática:</strong></p>
+                            <p class="math">lim(x→a) f(x) = L</p>
+                        </div>
+                        <p>Este conceito é essencial para entender continuidade, derivadas e integrais. Nesta WebQuest, você explorará os limites através de atividades práticas e investigativas.</p>
+                    </div>
+                </section>
+
+                <section id="tarefa" class="section">
+                    <h2>Sua Tarefa</h2>
+                    <div class="section-content">
+                        <p>Você será um <strong>pesquisador matemático</strong> investigando o comportamento de funções quando suas variáveis se aproximam de valores específicos.</p>
+                        <div class="highlight-box">
+                            <p><strong>Objetivo Principal:</strong></p>
+                            <ul class="objectives">
+                                <li><span class="number">1.</span> Compreender a definição formal de limite</li>
+                                <li><span class="number">2.</span> Calcular limites usando diferentes técnicas</li>
+                                <li><span class="number">3.</span> Aplicar limites em problemas reais</li>
+                                <li><span class="number">4.</span> Apresentar suas descobertas em um relatório</li>
+                            </ul>
+                        </div>
+                        <p>Ao final desta WebQuest, você terá desenvolvido uma compreensão profunda de como os limites funcionam e por que são tão importantes para o cálculo moderno.</p>
+                    </div>
+                </section>
+
+                <section id="processo" class="section">
+                    <h2>Processo (Etapas)</h2>
+                    <div class="section-content">
+                        <div class="steps">
+                            <div class="step">
+                                <div class="step-number">1</div>
+                                <div class="step-content">
+                                    <h3>Exploração Inicial</h3>
+                                    <p>Assista aos vídeos introdutórios sobre limites e familiarize-se com a notação matemática.</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">2</div>
+                                <div class="step-content">
+                                    <h3>Estudo de Casos</h3>
+                                    <p>Analise exemplos práticos de funções e seus limites usando gráficos interativos.</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">3</div>
+                                <div class="step-content">
+                                    <h3>Resolução de Problemas</h3>
+                                    <p>Resolva exercícios progressivos, começando pelos mais simples até os mais complexos.</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">4</div>
+                                <div class="step-content">
+                                    <h3>Investigação Independente</h3>
+                                    <p>Escolha uma função de seu interesse e investigue seu comportamento em limites específicos.</p>
+                                </div>
+                            </div>
+                            <div class="step">
+                                <div class="step-number">5</div>
+                                <div class="step-content">
+                                    <h3>Apresentação de Resultados</h3>
+                                    <p>Prepare um relatório com suas descobertas, gráficos e conclusões.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="tutorial" class="section">
+                    <h2>Tutorial: Passo a Passo para Calcular Limites</h2>
+                    <div class="section-content">
+                        <div class="methods">
+                            <div class="method-card">
+                                <h3><span class="method-number">1</span> Método: Substituição Direta</h3>
+                                <p><strong>Quando usar:</strong> Quando a função é contínua no ponto.</p>
+                                <p><strong>Passos:</strong></p>
+                                <ol>
+                                    <li>Identifique o valor de 'a' para o qual x tende</li>
+                                    <li>Substitua x = a na função f(x)</li>
+                                    <li>Calcule o resultado</li>
+                                </ol>
+                                <div class="example">
+                                    <p><strong>Exemplo:</strong> lim(x→2) (x² + 3x) = 2² + 3(2) = 4 + 6 = <strong>10</strong></p>
+                                </div>
+                            </div>
+
+                            <div class="method-card">
+                                <h3><span class="method-number">2</span> Método: Fatoração</h3>
+                                <p><strong>Quando usar:</strong> Quando há indeterminação 0/0.</p>
+                                <p><strong>Passos:</strong></p>
+                                <ol>
+                                    <li>Identifique a indeterminação (0/0, ∞/∞, etc)</li>
+                                    <li>Fatore o numerador e denominador</li>
+                                    <li>Cancele os fatores comuns</li>
+                                    <li>Aplique substituição direta</li>
+                                </ol>
+                                <div class="example">
+                                    <p><strong>Exemplo:</strong> lim(x→3) (x² - 9)/(x - 3) = lim(x→3) (x+3)(x-3)/(x-3) = lim(x→3) (x+3) = <strong>6</strong></p>
+                                </div>
+                            </div>
+
+                            <div class="method-card">
+                                <h3><span class="method-number">3</span> Método: Racionalização</h3>
+                                <p><strong>Quando usar:</strong> Quando há raízes quadradas ou cúbicas.</p>
+                                <p><strong>Passos:</strong></p>
+                                <ol>
+                                    <li>Multiplique numerador e denominador pelo conjugado</li>
+                                    <li>Simplifique a expressão</li>
+                                    <li>Cancele fatores comuns</li>
+                                    <li>Aplique substituição direta</li>
+                                </ol>
+                                <div class="example">
+                                    <p><strong>Exemplo:</strong> lim(x→0) √(x+1) - 1 / x = 1/2</p>
+                                </div>
+                            </div>
+
+                            <div class="method-card">
+                                <h3><span class="method-number">4</span> Método: Regra de L'Hôpital</h3>
+                                <p><strong>Quando usar:</strong> Para formas indeterminadas 0/0 ou ∞/∞.</p>
+                                <p><strong>Passos:</strong></p>
+                                <ol>
+                                    <li>Verifique se tem indeterminação 0/0 ou ∞/∞</li>
+                                    <li>Derive o numerador e o denominador separadamente</li>
+                                    <li>Calcule o limite da razão das derivadas</li>
+                                </ol>
+                                <div class="example">
+                                    <p><strong>Nota:</strong> Aplique apenas quando a substituição direta resulta em 0/0 ou ∞/∞</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tip-box orange">
+                            <p><strong>💡 Dica Importante:</strong> Sempre tente substituição direta primeiro. Se resultar em uma indeterminação, escolha o método apropriado. Use ferramentas como Desmos ou GeoGebra para visualizar o comportamento da função!</p>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="exercicios" class="section">
+                    <h2>Exercícios Práticos</h2>
+                    <div class="section-content">
+                        <div class="exercises">
+                            <div class="exercise-card">
+                                <h3>Exercício 1: Nível Básico</h3>
+                                <p><strong>Calcule:</strong> lim(x→2) (3x + 5)</p>
+                                <details class="solution">
+                                    <summary>Ver Solução</summary>
+                                    <div class="solution-content">
+                                        <p>Usando substituição direta:</p>
+                                        <p>lim(x→2) (3x + 5) = 3(2) + 5 = 6 + 5 = <strong>11</strong></p>
+                                    </div>
+                                </details>
+                            </div>
+
+                            <div class="exercise-card">
+                                <h3>Exercício 2: Nível Básico</h3>
+                                <p><strong>Calcule:</strong> lim(x→1) (x² - 1)/(x - 1)</p>
+                                <details class="solution">
+                                    <summary>Ver Solução</summary>
+                                    <div class="solution-content">
+                                        <p>Substituição direta resulta em 0/0 (indeterminação)</p>
+                                        <p>Fatorando: (x² - 1)/(x - 1) = (x+1)(x-1)/(x-1) = x + 1</p>
+                                        <p>lim(x→1) (x + 1) = 1 + 1 = <strong>2</strong></p>
+                                    </div>
+                                </details>
+                            </div>
+
+                            <div class="exercise-card">
+                                <h3>Exercício 3: Nível Intermediário</h3>
+                                <p><strong>Calcule:</strong> lim(x→0) (sen(x))/x</p>
+                                <details class="solution">
+                                    <summary>Ver Solução</summary>
+                                    <div class="solution-content">
+                                        <p>Este é um limite fundamental do cálculo!</p>
+                                        <p>Resultado: <strong>1</strong></p>
+                                        <p>Dica: Use a Regra de L'Hôpital ou consulte a tabela de limites fundamentais.</p>
+                                    </div>
+                                </details>
+                            </div>
+
+                            <div class="exercise-card">
+                                <h3>Exercício 4: Nível Intermediário</h3>
+                                <p><strong>Calcule:</strong> lim(x→3) (x² - 9)/(x² - 5x + 6)</p>
+                                <details class="solution">
+                                    <summary>Ver Solução</summary>
+                                    <div class="solution-content">
+                                        <p>Numerador: x² - 9 = (x+3)(x-3)</p>
+                                        <p>Denominador: x² - 5x + 6 = (x-2)(x-3)</p>
+                                        <p>Simplificando: (x+3)(x-3)/(x-2)(x-3) = (x+3)/(x-2)</p>
+                                        <p>lim(x→3) (x+3)/(x-2) = (3+3)/(3-2) = 6/1 = <strong>6</strong></p>
+                                    </div>
+                                </details>
+                            </div>
+
+                            <div class="exercise-card">
+                                <h3>Exercício 5: Nível Avançado</h3>
+                                <p><strong>Calcule:</strong> lim(x→∞) (3x² + 2x + 1)/(5x² - x + 3)</p>
+                                <details class="solution">
+                                    <summary>Ver Solução</summary>
+                                    <div class="solution-content">
+                                        <p>Para limites no infinito, divida por x² (maior potência):</p>
+                                        <p>= lim(x→∞) (3 + 2/x + 1/x²)/(5 - 1/x + 3/x²)</p>
+                                        <p>Quando x→∞, 1/x e 1/x² tendem a 0</p>
+                                        <p>= 3/5 = <strong>0.6</strong></p>
+                                    </div>
+                                </details>
+                            </div>
+
+                            <div class="challenge-box">
+                                <h3>🎯 Desafio Final</h3>
+                                <p><strong>Crie seu próprio exercício:</strong> Escolha uma função qualquer e calcule o limite em um ponto específico. Documente o processo passo a passo e compartilhe com seus colegas!</p>
+                                <p>Use as ferramentas Desmos ou GeoGebra para visualizar sua função e verificar se seu resultado está correto.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="recursos" class="section">
+                    <h2>Recursos Recomendados</h2>
+                    <div class="section-content">
+                        <h3>📺 Vídeos em Destaque</h3>
+                        <div class="videos-grid">
+                            <a href="https://youtu.be/yDVBThCroYw?si=P3ESL0l4wPZYK5A8" target="_blank" class="video-card">
+                                <img src="https://img.youtube.com/vi/yDVBThCroYw/maxresdefault.jpg" alt="Dicas de Limites">
+                                <div class="video-overlay">
+                                    <div class="play-button">▶</div>
+                                </div>
+                                <p>Dicas de Limites - Prof. Fabiano Mota</p>
+                            </a>
+                            <a href="https://youtu.be/4iNhfO8MyMw?si=pihOVUu6hd5xCynX" target="_blank" class="video-card">
+                                <img src="https://img.youtube.com/vi/4iNhfO8MyMw/maxresdefault.jpg" alt="The Limit of a Function">
+                                <div class="video-overlay">
+                                    <div class="play-button">▶</div>
+                                </div>
+                                <p>The Limit of a Function - Aula 1</p>
+                            </a>
+                        </div>
+
+                        <h3>📺 Mais Vídeos Educacionais</h3>
+                        <ul class="resource-list">
+                            <li><a href="https://www.youtube.com/watch?v=K72ePaJbg2o" target="_blank">🧩 [APRENDA FACIL] Limites de funções</a></li>
+                            <li><a href="https://pt.khanacademy.org/math/ap-calculus-ab/ab-limits-new/ab-1-2/a/limits-intro" target="_blank">Khan Academy - Introdução aos Limites</a></li>
+                            <li><a href="https://www.youtube.com/playlist?list=PL9M-81hmWCNLjmIpzYP0gRtoQILA66amT" target="_blank">Playlist: O limite de uma função</a></li>
+                        </ul>
+
+                        <h3>📚 Artigos e Exercícios</h3>
+                        <ul class="resource-list">
+                            <li><a href="https://www.todamateria.com.br/exercicios-sobre-calculo-do-limite-de-uma-funcao-com-gabarito/" target="_blank">Exercícios com Gabarito - Toda Matéria</a></li>
+                            <li><a href="https://www.superprof.com.br/recursos/funcao-aprendendo-fazer-simulado/" target="_blank">Exercícios de Limites - Superprof</a></li>
+                            <li><a href="https://www.vivendoentresimbolos.com/2015/07/curso-calculo-aula-6-exercicios-resolvidos-propriedades-dos-limites.html" target="_blank">Propriedades dos Limites - Vivendo Entre Símbolos</a></li>
+                        </ul>
+
+                        <h3>🔧 Ferramentas Interativas</h3>
+                        <ul class="resource-list">
+                            <li><a href="https://www.desmos.com/calculator" target="_blank">Desmos - Calculadora Gráfica Online</a></li>
+                            <li><a href="https://www.geogebra.org/calculator" target="_blank">GeoGebra - Explorador Matemático</a></li>
+                            <li><a href="https://www.wolframalpha.com/" target="_blank">Wolfram Alpha - Computador de Conhecimento</a></li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section id="orientacao" class="section">
+                    <h2>Orientação e Dicas</h2>
+                    <div class="section-content">
+                        <div class="tip-box green">
+                            <h3>✓ Dicas para o Sucesso</h3>
+                            <ul>
+                                <li>• Comece com exemplos simples antes de abordar problemas complexos</li>
+                                <li>• Use gráficos para visualizar o comportamento das funções</li>
+                                <li>• Pratique a notação matemática regularmente</li>
+                                <li>• Trabalhe em grupo para discutir diferentes abordagens</li>
+                                <li>• Revise os teoremas sobre limites frequentemente</li>
+                            </ul>
+                        </div>
+
+                        <div class="tip-box yellow">
+                            <h3>⚠️ Erros Comuns a Evitar</h3>
+                            <ul>
+                                <li>• Confundir limite com valor da função no ponto</li>
+                                <li>• Esquecer de verificar limites laterais (esquerda e direita )</li>
+                                <li>• Aplicar regras de limite sem verificar as condições</li>
+                                <li>• Negligenciar indeterminações (0/0, ∞/∞, etc.)</li>
+                            </ul>
+                        </div>
+
+                        <div class="tip-box blue">
+                            <h3>💡 Estratégias de Resolução</h3>
+                            <ul>
+                                <li>1. Substitua diretamente o valor de x (se não resultar em indeterminação)</li>
+                                <li>2. Fatore ou simplifique a expressão</li>
+                                <li>3. Racionalize quando houver raízes</li>
+                                <li>4. Use a Regra de L'Hôpital para indeterminações</li>
+                                <li>5. Analise graficamente para confirmar seu resultado</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section id="conclusao" class="section">
+                    <h2>Conclusão</h2>
+                    <div class="section-content">
+                        <p>Ao completar esta WebQuest, você terá desenvolvido uma compreensão sólida do conceito de limite, um dos pilares fundamentais do cálculo moderno.</p>
+                        <div class="highlight-box">
+                            <p><strong>Competências Adquiridas:</strong></p>
+                            <ul class="competencies">
+                                <li>✓ Compreender e aplicar a definição formal de limite</li>
+                                <li>✓ Calcular limites usando várias técnicas</li>
+                                <li>✓ Identificar e resolver indeterminações</li>
+                                <li>✓ Aplicar limites em contextos práticos</li>
+                                <li>✓ Comunicar ideias matemáticas claramente</li>
+                            </ul>
+                        </div>
+                        <p>Os limites não são apenas um conceito abstrato – eles são ferramentas poderosas usadas em engenharia, física, economia e muitas outras áreas. Sua jornada de aprendizado aqui é apenas o começo!</p>
+                    </div>
+                </section>
+
+                <section id="autores" class="section">
+                    <h2>Autores e Créditos</h2>
+                    <div class="section-content">
+                        <div class="card">
+                            <h3>Desenvolvido por:</h3>
+                            <div class="authors">
+                                <div class="author">
+                                    <p class="author-name">Thais Gracielli Leandro da Silva</p>
+                                    <p class="author-course">Análise e Desenvolvimento de Sistemas - Ciclo 2</p>
+                                </div>
+                                <div class="author">
+                                    <p class="author-name">Letícia Pereira</p>
+                                    <p class="author-course">Análise e Desenvolvimento de Sistemas - Ciclo 2</p>
+                                </div>
+                            </div>
+                            <p class="author-note">Esta WebQuest foi desenvolvida como uma atividade educacional interativa para alunos de Cálculo I e disciplinas relacionadas.</p>
+                        </div>
+
+                        <div class="card">
+                            <h3>Baseado na Metodologia WebQuest:</h3>
+                            <p>O conceito de WebQuest foi criado em 1995 por Bernie Dodge, professor estadual da Califórnia (EUA), como uma metodologia inovadora para usar a Internet de forma criativa na educação.</p>
+                        </div>
+
+                        <div class="card">
+                            <h3>Referências Principais:</h3>
+                            <ul>
+                                <li>• Khan Academy - Cálculo e Limites</li>
+                                <li>• Toda Matéria - Exercícios sobre Limites</li>
+                                <li>• Vivendo Entre Símbolos - Propriedades dos Limites</li>
+                                <li>• Superprof - Recursos Educacionais</li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="references">
+                    <h2>Referências Bibliográficas</h2>
+                    <div class="references-list">
+                        <p><strong>Khan Academy.</strong> Introdução aos limites. Disponível em: <a href="https://pt.khanacademy.org/math/ap-calculus-ab/ab-limits-new/ab-1-2/a/limits-intro" target="_blank">https://pt.khanacademy.org/math/ap-calculus-ab/ab-limits-new/ab-1-2/a/limits-intro</a></p>
+                        <p><strong>Toda Matéria.</strong> Exercícios sobre cálculo do limite de uma função. Disponível em: <a href="https://www.todamateria.com.br/exercicios-sobre-calculo-do-limite-de-uma-funcao-com-gabarito/" target="_blank">https://www.todamateria.com.br/exercicios-sobre-calculo-do-limite-de-uma-funcao-com-gabarito/</a></p>
+                        <p><strong>Vivendo Entre Símbolos.</strong> Aula 6 - Exercícios envolvendo as Propriedades de Limites. Disponível em: <a href="https://www.vivendoentresimbolos.com/2015/07/curso-calculo-aula-6-exercicios-resolvidos-propriedades-dos-limites.html" target="_blank">https://www.vivendoentresimbolos.com/2015/07/curso-calculo-aula-6-exercicios-resolvidos-propriedades-dos-limites.html</a></p>
+                        <p><strong>Superprof.</strong> Exercícios de limites de funções. Disponível em: <a href="https://www.superprof.com.br/recursos/funcao-aprendendo-fazer-simulado/" target="_blank">https://www.superprof.com.br/recursos/funcao-aprendendo-fazer-simulado/</a></p>
+                        <p><strong>Dodge, B.</strong> (1995 ). Some thoughts about WebQuests. Disponível em: <a href="http://webquest.org" target="_blank">http://webquest.org</a></p>
+                    </div>
+                </section>
+
+                <footer class="footer">
+                    <p>WebQuest: Desvendando os Limites © 2026 | Uma atividade educacional interativa</p>
+                </footer>
+            </main>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
